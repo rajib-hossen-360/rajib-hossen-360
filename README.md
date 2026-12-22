@@ -10,12 +10,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vcenter=true&width=500&lines=Frontend+Developer;React.js+%7C+Next.js+%7C+Redux;Tailwind+CSS+%7C+Vite+%7C+JavaScript;Computer+Science+Student" alt="Typing SVG" />
 </p>
 
+
 ### 👨‍💻 About Me
-* 🎓 Computer Science & Engineering Student at **Bangladesh University**
-* 💡 Passionate about building modern, fast, and responsive web applications
-* 🚀 Specialized in **React.js, Next.js, Redux, Vite, and Tailwind CSS**
-* 🛠️ Active user of **Git, GitHub, Vercel, and Netlify** for version control & deployment
-* 📫 How to reach me: **rajibhossen2k24@gmail.com**
+
+- 🎓 CSE undergraduate at **Bangladesh University**, interested in software engineering and full-stack development.
+- 💻 I build responsive web applications, REST APIs, and database-driven systems.
+- 🛠️ I work with **React, Next.js, TypeScript, Node.js, Express.js, PostgreSQL, and Tailwind CSS**.
+- 🧩 I value clean code, maintainable architecture, and reliable user experiences.
+- 🚀 My goal is to grow as a software engineer by building practical applications and continuously improving my technical skills.
+
 
 ---
 
