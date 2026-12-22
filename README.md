@@ -22,6 +22,15 @@
 
 ---
 
+
+### 🚀 Current Activities & Focus
+
+- 🔭 Currently building full-stack web applications and database-driven systems.
+- 🌱 Exploring advanced TypeScript, Docker, Prisma ORM, and backend architecture.
+- 💡 Practicing REST API development, PostgreSQL database design, and authentication.
+- 🎯 Focused on improving software engineering fundamentals and building scalable applications.
+- 🤝 Interested in collaborating on meaningful open-source and software development projects.
+
 ### 💻 Tech Stack & Tools
 
 #### Frontend & Core
