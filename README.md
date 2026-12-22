@@ -1,6 +1,10 @@
 # Hi there, I'm Rajib Hossen 👋
 
 <p align="center">
+  <img src="./rajib-github-profile-banner.png" alt="Rajib Hossen - Full-Stack Developer Banner" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vcenter=true&width=500&lines=Frontend+Developer;React.js+%7C+Next.js+%7C+Redux;Tailwind+CSS+%7C+Vite+%7C+JavaScript;Computer+Science+Student" alt="Typing SVG" />
 </p>
 
